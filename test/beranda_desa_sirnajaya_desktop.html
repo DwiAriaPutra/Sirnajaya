@@ -1,0 +1,825 @@
+<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda — Portal Resmi Desa Sirnajaya</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C98A2C',
+        'light-primary': '#004526',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B5E3A',
+        'light-on-primary-container': '#92D5A8',
+        'light-secondary': '#845400',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFB958',
+        'light-on-secondary-container': '#744900',
+        'light-tertiary': '#662731',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#823D47',
+        'light-on-tertiary-container': '#FFB2BA',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8FAF7',
+        'light-on-background': '#191C1B',
+        'light-surface': '#F8FAF7',
+        'light-surface-dim': '#D8DBD8',
+        'light-surface-bright': '#F8FAF7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F1',
+        'light-surface-container': '#ECEEEB',
+        'light-surface-container-high': '#E7E9E6',
+        'light-surface-container-highest': '#E1E3E0',
+        'light-on-surface': '#191C1B',
+        'light-surface-variant': '#DCE5DB',
+        'light-on-surface-variant': '#404942',
+        'light-outline': '#707971',
+        'light-outline-variant': '#C0C9BF',
+        'light-inverse-surface': '#2E312F',
+        'light-inverse-on-surface': '#EFF1EE',
+        'light-inverse-primary': '#92D5A8',
+        'dark-primary': '#92D5A8',
+        'dark-on-primary': '#00391E',
+        'dark-primary-container': '#1B5E3A',
+        'dark-on-primary-container': '#92D5A8',
+        'dark-secondary': '#FFB958',
+        'dark-on-secondary': '#462B00',
+        'dark-secondary-container': '#9E6600',
+        'dark-on-secondary-container': '#FFF7F1',
+        'dark-tertiary': '#FFB2BA',
+        'dark-on-tertiary': '#571C26',
+        'dark-tertiary-container': '#823D47',
+        'dark-on-tertiary-container': '#FFB2BA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111413',
+        'dark-on-background': '#E1E3E0',
+        'dark-surface': '#111413',
+        'dark-surface-dim': '#111413',
+        'dark-surface-bright': '#373A38',
+        'dark-surface-container-lowest': '#0C0F0E',
+        'dark-surface-container-low': '#191C1B',
+        'dark-surface-container': '#1D201F',
+        'dark-surface-container-high': '#272B29',
+        'dark-surface-container-highest': '#323534',
+        'dark-on-surface': '#E1E3E0',
+        'dark-surface-variant': '#404942',
+        'dark-on-surface-variant': '#C0C9BF',
+        'dark-outline': '#8A938A',
+        'dark-outline-variant': '#404942',
+        'dark-inverse-surface': '#E1E3E0',
+        'dark-inverse-on-surface': '#2E312F',
+        'dark-inverse-primary': '#296A45',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Gelasio"', 'sans-serif'],
+        'headline': ['"Gelasio"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Gelasio:wght@600;700&amp;family=PT+Sans:wght@400;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation Shell -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-lg h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="beranda_desa_sirnajaya_desktop.html" class="flex items-center gap-gutter-sm shrink-0">
+          <img src="logo.png" alt="Logo Kabupaten Tasikmalaya" class="w-10 h-10 object-contain shrink-0">
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-light-on-surface leading-tight" data-design-text-token="title-md">Desa Sirnajaya</span>
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Kec. Karangjaya · Kab. Tasikmalaya</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="beranda_desa_sirnajaya_desktop.html" aria-current="page" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-gutter-sm" data-design-text-token="label-lg">Beranda</a>
+          <div class="relative group">
+            <a href="profil_desa_desa_sirnajaya.html" aria-haspopup="true" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-gutter-sm transition-colors duration-state-change" data-design-text-token="body-md">Profil Desa</a>
+            <div class="hidden group-hover:flex group-focus-within:flex absolute left-1/2 top-full z-40 w-48 -translate-x-1/2 pt-gutter-sm">
+              <nav aria-label="Menu Profil Desa" class="flex w-full flex-col gap-gutter-xs rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-sm shadow-lg">
+                <a href="data_desa_desa_sirnajaya.html" class="rounded px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface-variant hover:bg-light-surface-container-low">Data Desa</a>
+                <a href="pemerintahan_desa_sirnajaya.html" class="rounded px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface-variant hover:bg-light-surface-container-low">Pemerintahan</a>
+              </nav>
+            </div>
+          </div>
+          <div class="relative group">
+            <a href="potensi_wisata_desa_sirnajaya.html" aria-haspopup="true" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-gutter-sm transition-colors duration-state-change" data-design-text-token="body-md">Potensi &amp; Wisata</a>
+            <div class="hidden group-hover:flex group-focus-within:flex absolute left-1/2 top-full z-40 w-48 -translate-x-1/2 pt-gutter-sm">
+              <nav aria-label="Menu Potensi dan Wisata" class="flex w-full flex-col gap-gutter-xs rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-sm shadow-lg">
+                <a href="ekowisata_desa_sirnajaya.html" class="rounded px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface-variant hover:bg-light-surface-container-low">Ekowisata</a>
+                <a href="umkm_desa_sirnajaya.html" class="rounded px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface-variant hover:bg-light-surface-container-low">UMKM</a>
+              </nav>
+            </div>
+          </div>
+          <a href="kontak_desa_sirnajaya.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-gutter-sm transition-colors duration-state-change" data-design-text-token="body-md">Kontak</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <details class="relative lg:hidden">
+            <summary aria-label="Buka navigasi utama" class="list-none cursor-pointer inline-flex items-center justify-center w-10 h-10 rounded text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+            </summary>
+            <nav aria-label="Navigasi Utama" class="absolute right-0 top-full mt-gutter-sm min-w-56 flex flex-col gap-gutter-xs rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-sm shadow-lg">
+              <a href="beranda_desa_sirnajaya_desktop.html" aria-current="page" class="rounded px-gutter-sm py-gutter-xs font-label text-label-md text-light-primary bg-light-surface-container-low">Beranda</a>
+              <details class="flex flex-col gap-gutter-xs">
+                <summary class="list-none cursor-pointer rounded px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface-variant hover:bg-light-surface-container-low">Profil Desa</summary>
+                <nav aria-label="Menu Profil Desa" class="flex flex-col gap-gutter-xs pl-gutter-md">
+                  <a href="profil_desa_desa_sirnajaya.html" class="rounded px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface-variant hover:bg-light-surface-container-low">Profil Desa</a>
+                  <a href="data_desa_desa_sirnajaya.html" class="rounded px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface-variant hover:bg-light-surface-container-low">Data Desa</a>
+                  <a href="pemerintahan_desa_sirnajaya.html" class="rounded px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface-variant hover:bg-light-surface-container-low">Pemerintahan</a>
+                </nav>
+              </details>
+              <details class="flex flex-col gap-gutter-xs">
+                <summary class="list-none cursor-pointer rounded px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface-variant hover:bg-light-surface-container-low">Potensi &amp; Wisata</summary>
+                <nav aria-label="Menu Potensi dan Wisata" class="flex flex-col gap-gutter-xs pl-gutter-md">
+                  <a href="potensi_wisata_desa_sirnajaya.html" class="rounded px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface-variant hover:bg-light-surface-container-low">Potensi &amp; Wisata</a>
+                  <a href="ekowisata_desa_sirnajaya.html" class="rounded px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface-variant hover:bg-light-surface-container-low">Ekowisata</a>
+                  <a href="umkm_desa_sirnajaya.html" class="rounded px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface-variant hover:bg-light-surface-container-low">UMKM</a>
+                </nav>
+              </details>
+              <a href="kontak_desa_sirnajaya.html" class="rounded px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface-variant hover:bg-light-surface-container-low">Kontak</a>
+            </nav>
+          </details>
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="hidden lg:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Layanan Surat</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="profil" class="flex-1">
+
+      <!-- Editorial Hero & Section Anchor Bar -->
+      <section class="max-w-6xl mx-auto px-gutter-lg pt-gutter-xl pb-section-sm">
+        <div class="flex flex-col gap-gutter-md mb-gutter-xl">
+          <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+            <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Beranda Portal Desa</span>
+          </nav>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end">
+            <div class="lg:col-span-8 flex flex-col gap-gutter-sm">
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface text-balance">Beranda Desa Sirnajaya</h1>
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">Mengenal sejarah, tata wilayah, demografi, potensi unggulan, dan susunan pemerintahan Desa Sirnajaya, Kecamatan Karangjaya, Kabupaten Tasikmalaya.</p>
+            </div>
+            <div class="lg:col-span-4 flex lg:justify-end">
+              <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md px-gutter-lg py-gutter-md flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">verified</span>
+                <div class="flex flex-col">
+                  <span class="font-label text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">Kode Wilayah Kemendagri</span>
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">32.06.21.2001</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <figure class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest">
+          <img src="lanskap%20sirnajaya.jpg" alt="Lanskap perkampungan, persawahan, dan perbukitan Desa Sirnajaya dari udara" class="w-full h-96 object-cover">
+          <figcaption class="px-gutter-lg py-gutter-sm bg-light-surface-container-low border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Lanskap Desa Sirnajaya, Kecamatan Karangjaya.</span>
+            <span class="font-mono text-mono-sm text-light-primary tabular-nums shrink-0" data-design-text-token="mono-sm">Jawa Barat</span>
+          </figcaption>
+        </figure>
+
+        <!-- Quick-Jump Anchor Navigation -->
+        <nav aria-label="Daftar Bagian Profil" class="mt-gutter-lg flex flex-wrap items-center gap-gutter-sm">
+          <a href="#sejarah" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-variant text-light-primary font-label text-label-lg hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change" data-design-text-token="label-lg">Sejarah Desa</a>
+          <a href="#visi-misi" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:border-light-primary hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Visi &amp; Misi</a>
+          <a href="#geografis" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:border-light-primary hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Kondisi Geografis</a>
+          <a href="#kependudukan" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:border-light-primary hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Data Kependudukan</a>
+          <a href="#peta" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:border-light-primary hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Peta Wilayah</a>
+          <a href="#potensi" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:border-light-primary hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Potensi Desa</a>
+          <a href="#pemerintahan" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:border-light-primary hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Struktur Pemerintahan</a>
+        </nav>
+      </section>
+
+      <!-- 1. Sejarah Desa Sirnajaya -->
+      <section id="sejarah" class="max-w-6xl mx-auto px-gutter-lg py-section-sm border-t border-light-outline-variant">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <span class="font-label text-label-md text-light-secondary uppercase tracking-wider" data-design-text-token="label-md">Bab 01 · Sejarah dan Perkembangan</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Sejarah Singkat Desa Sirnajaya</h2>
+            <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Asal Mula Pembentukan (1918)</h3>
+            <p class="font-body text-body-lg text-light-on-surface max-w-prose text-pretty" data-design-text-token="body-lg">
+              Cikal bakal Desa Sirnajaya bermula pada tahun 1918 dengan nama Desa Cisarana. Dalam perkembangannya, wilayah ini kemudian bergabung dengan Gunungsangkur sehingga membentuk kesatuan wilayah bernama Desa Gunungsangkur.
+            </p>
+            <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Dinamika Masa Pergolakan</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
+              Pada periode masuknya gerakan DI/TII ke wilayah Desa Gunungsangkur, terjadi dinamika konflik antara kelompok yang mendukung pemerintahan sah Republik Indonesia di bawah Presiden Ir. Soekarno dengan pihak yang mendukung Negara Islam. Salah satu peristiwa sejarah di masa ini adalah pertempuran yang terjadi di Gunung Kunci, sebuah bukit di dataran Desa Gunungsangkur yang saat ini termasuk ke dalam wilayah Dusun Sukajaya.
+            </p>
+            <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Perubahan Nama dan Pemekaran Wilayah (1984)</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
+              Memasuki era kemerdekaan dan penataan pemerintahan desa, nama Desa Gunungsangkur resmi diubah menjadi Desa Sirnajaya. Selanjutnya, seiring bertambahnya jumlah penduduk dan kebutuhan pelayanan masyarakat, pada tahun 1984 wilayah Dusun Citalahab dimekarkan dan berdiri sendiri menjadi Desa Citalahab.
+            </p>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <figure class="rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest">
+              <img src="kantor desa.jpg" alt="Kantor Desa Sirnajaya" class="w-full h-64 object-cover">
+              <figcaption class="px-gutter-md py-gutter-sm font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                Kantor Pemerintah Desa Sirnajaya sebagai pusat musyawarah warga.
+              </figcaption>
+            </figure>
+
+            <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Tonggak Sejarah</h3>
+              <dl class="flex flex-col gap-gutter-sm">
+                <div class="flex items-baseline gap-gutter-md pb-gutter-sm border-b border-light-outline-variant">
+                  <dt class="font-mono text-mono-md text-light-primary tabular-nums shrink-0" data-design-text-token="mono-md">1918</dt>
+                  <dd class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Cikal bakal wilayah bermula sebagai Desa Cisarana.</dd>
+                </div>
+                <div class="flex items-baseline gap-gutter-md pb-gutter-sm border-b border-light-outline-variant">
+                  <dt class="font-mono text-mono-md text-light-primary tabular-nums shrink-0" data-design-text-token="mono-md">DI/TII</dt>
+                  <dd class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Pertempuran Gunung Kunci, kini termasuk wilayah Dusun Sukajaya.</dd>
+                </div>
+                <div class="flex items-baseline gap-gutter-md">
+                  <dt class="font-mono text-mono-md text-light-primary tabular-nums shrink-0" data-design-text-token="mono-md">1984</dt>
+                  <dd class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Desa Sirnajaya berganti nama dan Dusun Citalahab dimekarkan.</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Visi dan Misi -->
+      <section id="visi-misi" class="bg-light-surface-container-low border-y border-light-outline-variant py-section-lg">
+        <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs max-w-prose">
+            <span class="font-label text-label-md text-light-secondary uppercase tracking-wider" data-design-text-token="label-md">Bab 02 · Arah Pembangunan</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Visi dan Misi Desa</h2>
+          </div>
+
+          <!-- Visi Callout -->
+          <div class="bg-light-primary text-light-on-primary rounded-lg p-gutter-xl flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-light-on-primary-container uppercase tracking-wider" data-design-text-token="label-md">Visi Desa Sirnajaya 2021–2027</span>
+            <blockquote class="font-headline text-headline-md text-light-on-primary text-balance" data-design-text-token="headline-md">
+              “Terwujudnya Desa Sirnajaya yang Mandiri, Sejahtera, Berbudaya Sunda, dan Lestari Berbasis Agrowisata Pegunungan.”
+            </blockquote>
+          </div>
+
+          <!-- Misi Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex gap-gutter-md h-full">
+              <span class="font-headline text-headline-md text-light-primary shrink-0" data-design-text-token="headline-md">1.</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Tata Kelola Pemerintahan Transparan</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Meningkatkan kualitas pelayanan administrasi kependudukan yang cepat, akuntabel, dan terbuka bagi seluruh warga.</p>
+              </div>
+            </article>
+
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex gap-gutter-md h-full">
+              <span class="font-headline text-headline-md text-light-primary shrink-0" data-design-text-token="headline-md">2.</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Kemandirian Ekonomi Pertanian &amp; Wisata</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Mengembangkan hilirisasi kopi rakyat, hortikultura, dan ekowisata Puncak Pasir Kimaung melalui penguatan BUMDes dan UMKM.</p>
+              </div>
+            </article>
+
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex gap-gutter-md h-full">
+              <span class="font-headline text-headline-md text-light-primary shrink-0" data-design-text-token="headline-md">3.</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Pembangunan Infrastruktur Merata</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Memperkuat konektivitas jalan penghubung antardusun, jaringan irigasi persawahan, serta akses air bersih pegunungan.</p>
+              </div>
+            </article>
+
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex gap-gutter-md h-full">
+              <span class="font-headline text-headline-md text-light-primary shrink-0" data-design-text-token="headline-md">4.</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Kelestarian Alam &amp; Budaya Lokal</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Menjaga kawasan resapan air Gunung Batu serta melestarikan tradisi gotong royong dan seni budaya Sunda.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Kondisi Geografis -->
+      <section id="geografis" class="max-w-6xl mx-auto px-gutter-lg py-section-lg">
+        <div class="flex flex-col gap-gutter-xs max-w-prose mb-gutter-xl">
+          <span class="font-label text-label-md text-light-secondary uppercase tracking-wider" data-design-text-token="label-md">Bab 03 · Bentang Alam</span>
+          <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Kondisi Geografis</h2>
+        </div>
+
+        <!-- 2 Metric Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-gutter-md mb-gutter-xl items-stretch">
+          <!-- COMPONENT: card-outlined -->
+          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm h-full">
+            <span class="font-label text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">Luas Wilayah · BPS 2019</span>
+            <span class="font-mono text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">1.318 ha</span>
+          </article>
+          <article class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm h-full">
+            <span class="font-label text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">Ketinggian Wilayah</span>
+            <span class="font-mono text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">405,2 – 1.047 mdpl</span>
+          </article>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Topografi &amp; Tata Guna Lahan</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Desa Sirnajaya berada di Kecamatan Karangjaya, Kabupaten Tasikmalaya, Provinsi Jawa Barat. Topografinya beragam, terdiri dari sekitar 65% dataran, 25% perbukitan, dan 10% lereng berdasarkan informasi profil desa.
+            </p>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Publikasi BPS Kabupaten Tasikmalaya tahun 2019 mencatat luas wilayah 13,18 km² atau sekitar 1.318 hektare. Sementara itu, situs resmi Kecamatan Karangjaya mencantumkan luas sekitar 14,60 km² atau 1.460 hektare, sehingga terdapat perbedaan angka antar sumber.
+            </p>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Sebagian besar lahan dimanfaatkan secara produktif, terutama untuk pertanian sawah, ladang, dan perkebunan. Sektor pertanian menjadi salah satu potensi utama yang mendukung perekonomian masyarakat desa.
+            </p>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Bentang alam perbukitan juga mendukung potensi wisata alam dan kegiatan masyarakat berbasis lingkungan. Pengelolaan sumber daya alam secara berkelanjutan penting bagi pengembangan wilayah dan peningkatan kesejahteraan masyarakat.
+            </p>
+          </div>
+
+          <div class="lg:col-span-7">
+            <h3 class="font-headline text-headline-sm text-light-on-surface mb-gutter-md" data-design-text-token="headline-sm">Batas Wilayah Administratif</h3>
+            <!-- COMPONENT: table-standard -->
+            <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="bg-light-surface-container-low border-b border-light-outline-variant">
+                    <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant uppercase"><span data-design-text-token="label-md">Arah</span></th>
+                    <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant uppercase"><span data-design-text-token="label-md">Berbatasan Dengan</span></th>
+                    <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant uppercase"><span data-design-text-token="label-md">Kecamatan / Wilayah</span></th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant">
+                  <tr>
+                    <td class="px-gutter-lg py-gutter-md font-title text-title-md text-light-primary"><span data-design-text-token="title-md">Utara</span></td>
+                    <td class="px-gutter-lg py-gutter-md font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">Dusun Gunung Jantra</span></td>
+                    <td class="px-gutter-lg py-gutter-md font-body text-body-sm text-light-on-surface-variant"><span data-design-text-token="body-sm">Kecamatan Karangjaya</span></td>
+                  </tr>
+                  <tr>
+                    <td class="px-gutter-lg py-gutter-md font-title text-title-md text-light-primary"><span data-design-text-token="title-md">Selatan</span></td>
+                    <td class="px-gutter-lg py-gutter-md font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">Kawasan Hutan Lindung Perhutani</span></td>
+                    <td class="px-gutter-lg py-gutter-md font-body text-body-sm text-light-on-surface-variant"><span data-design-text-token="body-sm">Kecamatan Karangjaya</span></td>
+                  </tr>
+                  <tr>
+                    <td class="px-gutter-lg py-gutter-md font-title text-title-md text-light-primary"><span data-design-text-token="title-md">Timur</span></td>
+                    <td class="px-gutter-lg py-gutter-md font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">Desa Warga Jaya</span></td>
+                    <td class="px-gutter-lg py-gutter-md font-body text-body-sm text-light-on-surface-variant"><span data-design-text-token="body-sm">Kecamatan Karangjaya</span></td>
+                  </tr>
+                  <tr>
+                    <td class="px-gutter-lg py-gutter-md font-title text-title-md text-light-primary"><span data-design-text-token="title-md">Barat</span></td>
+                    <td class="px-gutter-lg py-gutter-md font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">Desa Sukawangi</span></td>
+                    <td class="px-gutter-lg py-gutter-md font-body text-body-sm text-light-on-surface-variant"><span data-design-text-token="body-sm">Kecamatan Karangjaya</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Data Wilayah dan Kependudukan -->
+      <section id="kependudukan" class="bg-light-surface-container-low border-y border-light-outline-variant py-section-lg">
+        <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs max-w-prose">
+              <span class="font-label text-label-md text-light-secondary uppercase tracking-wider" data-design-text-token="label-md">Bab 04 · Demografi</span>
+              <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Data Wilayah dan Kependudukan</h2>
+            </div>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Pemutakhiran Data Semester I · 2026</span>
+          </div>
+
+          <!-- Population KPI Strip -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">Total Penduduk</span>
+              <span class="font-mono text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">11.482</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Jiwa terdaftar</span>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">Kepala Keluarga</span>
+              <span class="font-mono text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">3.426</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Kartu Keluarga (KK)</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+            <!-- Dusun Table -->
+            <div class="lg:col-span-8 bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="bg-light-surface-container border-b border-light-outline-variant">
+                    <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant uppercase"><span data-design-text-token="label-md">Wilayah Dusun</span></th>
+                    <th scope="col" class="px-gutter-md py-gutter-md font-label text-label-md text-light-on-surface-variant uppercase text-right"><span data-design-text-token="label-md">RW / RT</span></th>
+                    <th scope="col" class="px-gutter-md py-gutter-md font-label text-label-md text-light-on-surface-variant uppercase text-right"><span data-design-text-token="label-md">Jumlah KK</span></th>
+                    <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant uppercase text-right"><span data-design-text-token="label-md">Penduduk</span></th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant">
+                  <tr>
+                    <td class="px-gutter-lg py-gutter-md font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">Dusun I — Gunungjantra</span></td>
+                    <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-light-on-surface-variant text-right tabular-nums"><span data-design-text-token="mono-md">2 / 6</span></td>
+                    <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-light-on-surface text-right tabular-nums"><span data-design-text-token="mono-md">—</span></td>
+                    <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-light-on-surface text-right tabular-nums"><span data-design-text-token="mono-md">—</span></td>
+                  </tr>
+                  <tr>
+                    <td class="px-gutter-lg py-gutter-md font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">Dusun II — Sukajaya</span></td>
+                    <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-light-on-surface-variant text-right tabular-nums"><span data-design-text-token="mono-md">2 / 6</span></td>
+                    <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-light-on-surface text-right tabular-nums"><span data-design-text-token="mono-md">—</span></td>
+                    <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-light-on-surface text-right tabular-nums"><span data-design-text-token="mono-md">—</span></td>
+                  </tr>
+                  <tr>
+                    <td class="px-gutter-lg py-gutter-md font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">Dusun III — Awiluar</span></td>
+                    <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-light-on-surface-variant text-right tabular-nums"><span data-design-text-token="mono-md">—</span></td>
+                    <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-light-on-surface text-right tabular-nums"><span data-design-text-token="mono-md">—</span></td>
+                    <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-light-on-surface text-right tabular-nums"><span data-design-text-token="mono-md">—</span></td>
+                  </tr>
+                  <tr>
+                    <td class="px-gutter-lg py-gutter-md font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">Dusun IV — Cibeunteur</span></td>
+                    <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-light-on-surface-variant text-right tabular-nums"><span data-design-text-token="mono-md">—</span></td>
+                    <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-light-on-surface text-right tabular-nums"><span data-design-text-token="mono-md">—</span></td>
+                    <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-light-on-surface text-right tabular-nums"><span data-design-text-token="mono-md">—</span></td>
+                  </tr>
+                  <tr>
+                    <td class="px-gutter-lg py-gutter-md font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">Dusun V — Sukasirna</span></td>
+                    <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-light-on-surface-variant text-right tabular-nums"><span data-design-text-token="mono-md">—</span></td>
+                    <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-light-on-surface text-right tabular-nums"><span data-design-text-token="mono-md">—</span></td>
+                    <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-light-on-surface text-right tabular-nums"><span data-design-text-token="mono-md">—</span></td>
+                  </tr>
+                  <tr>
+                    <td class="px-gutter-lg py-gutter-md font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">Dusun VI — Cinangsi</span></td>
+                    <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-light-on-surface-variant text-right tabular-nums"><span data-design-text-token="mono-md">—</span></td>
+                    <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-light-on-surface text-right tabular-nums"><span data-design-text-token="mono-md">—</span></td>
+                    <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-light-on-surface text-right tabular-nums"><span data-design-text-token="mono-md">—</span></td>
+                  </tr>
+                  <tr>
+                    <td class="px-gutter-lg py-gutter-md font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">Dusun VII — Girimekar</span></td>
+                    <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-light-on-surface-variant text-right tabular-nums"><span data-design-text-token="mono-md">—</span></td>
+                    <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-light-on-surface text-right tabular-nums"><span data-design-text-token="mono-md">—</span></td>
+                    <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-light-on-surface text-right tabular-nums"><span data-design-text-token="mono-md">—</span></td>
+                  </tr>
+                  <tr class="bg-light-surface-container-low font-bold">
+                    <td class="px-gutter-lg py-gutter-md font-title text-title-md text-light-primary"><span data-design-text-token="title-md">Total Desa Sirnajaya</span></td>
+                    <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-light-primary text-right tabular-nums"><span data-design-text-token="mono-md">—</span></td>
+                    <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-light-primary text-right tabular-nums"><span data-design-text-token="mono-md">—</span></td>
+                    <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-light-primary text-right tabular-nums"><span data-design-text-token="mono-md">—</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Mata Pencaharian Breakdown -->
+            <div class="lg:col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Mata Pencaharian Utama</h3>
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex justify-between font-body text-body-sm">
+                    <span class="text-light-on-surface" data-design-text-token="body-sm">Pertanian &amp; Perkebunan</span>
+                    <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">54%</span>
+                  </div>
+                  <div class="h-2 rounded-full bg-light-surface-container overflow-hidden">
+                    <div class="h-2 bg-light-primary rounded-full w-[54%]"></div>
+                  </div>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex justify-between font-body text-body-sm">
+                    <span class="text-light-on-surface" data-design-text-token="body-sm">Perdagangan &amp; UMKM</span>
+                    <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">21%</span>
+                  </div>
+                  <div class="h-2 rounded-full bg-light-surface-container overflow-hidden">
+                    <div class="h-2 bg-accent rounded-full w-[21%]"></div>
+                  </div>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex justify-between font-body text-body-sm">
+                    <span class="text-light-on-surface" data-design-text-token="body-sm">Jasa &amp; Pariwisata</span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">16%</span>
+                  </div>
+                  <div class="h-2 rounded-full bg-light-surface-container overflow-hidden">
+                    <div class="h-2 bg-light-primary-container rounded-full w-[16%]"></div>
+                  </div>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex justify-between font-body text-body-sm">
+                    <span class="text-light-on-surface" data-design-text-token="body-sm">ASN, Guru &amp; Lainnya</span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">9%</span>
+                  </div>
+                  <div class="h-2 rounded-full bg-light-surface-container overflow-hidden">
+                    <div class="h-2 bg-light-outline rounded-full w-[9%]"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Peta Wilayah -->
+      <section id="peta" class="max-w-6xl mx-auto px-gutter-lg py-section-lg">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs max-w-prose">
+            <span class="font-label text-label-md text-light-secondary uppercase tracking-wider" data-design-text-token="label-md">Bab 05 · Kartografi Desa</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Peta Wilayah Desa Sirnajaya</h2>
+          </div>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Kecamatan Karangjaya · Kabupaten Tasikmalaya</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+          <div class="lg:col-span-8 relative rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+            <a href="https://www.google.com/maps/place/Sirnajaya,+Karang+Jaya,+Tasikmalaya+Regency,+West+Java/@-7.455739,108.4037629,6577m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e65f4957dc2e1dd:0x60a08a0e01a8947d!8m2!3d-7.458436!4d108.4098014!16s%2Fg%2F120z1sy4?entry=ttu&amp;g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" aria-label="Buka lokasi Desa Sirnajaya di Google Maps" class="block">
+              <img src="peta%20sirnajaya.png" alt="Peta wilayah Desa Sirnajaya, Kecamatan Karangjaya, Kabupaten Tasikmalaya; lokasi Kantor Desa Sirnajaya ditandai pada peta." class="block w-full h-auto">
+            </a>
+          </div>
+
+          <aside class="lg:col-span-4 bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Keterangan Wilayah</h3>
+              <ul class="flex flex-col gap-gutter-sm">
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-body-lg text-light-primary shrink-0" aria-hidden="true">location_on</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm"><strong>Desa:</strong> Sirnajaya</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-body-lg text-light-secondary shrink-0" aria-hidden="true">water</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm"><strong>Kecamatan:</strong> Karangjaya</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-body-lg text-light-primary shrink-0" aria-hidden="true">eco</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm"><strong>Kabupaten:</strong> Tasikmalaya</span>
+                </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- 6. Potensi Desa -->
+      <section id="potensi" class="bg-light-surface-container-low border-y border-light-outline-variant py-section-lg">
+        <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs max-w-prose">
+            <span class="font-label text-label-md text-light-secondary uppercase tracking-wider" data-design-text-token="label-md">Bab 06 · Ekonomi &amp; Sumber Daya</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Potensi Unggulan Desa</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Tiga pilar ekonomi rakyat yang menopang kesejahteraan warga Desa Sirnajaya secara berkelanjutan.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Potensi 1 -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDKU-DF-D9ZReSFwhtRiryzIXLT2HP_J_av7ZLxbnPZgPYA4O7qCeJlM7S21ff52vcFJnkD0Z2M6MmBvdHnvkz1KLmc32MM-DAi4WyLf3f53esE_HeshaUBfTUPg0dcToqRIITVTTBT2-BnG1MSsz9IEGGGjStMx_aMC5ILntVG8EaTcsx0b3Vkc_nfl3-DpFkG7l-8NqaU8ipgtHa3Wx3kN5Qf4RZsjo_I6GDyM4VoI8Xyysr7HuoZluo" alt="Panen biji kopi Arabika dan pucuk teh hijau di perkebunan Desa Sirnajaya" class="w-full h-52 object-cover">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <span class="font-label text-label-md text-light-secondary uppercase tracking-wider" data-design-text-token="label-md">Pertanian &amp; Perkebunan</span>
+                <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Kopi &amp; Teh Rakyat</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Ditanam di ketinggian di atas 850 mdpl seluas 185 ha oleh Kelompok Tani Hutan Sirna, menghasilkan kopi bercita rasa khas Jawa Barat.
+                </p>
+              </div>
+            </article>
+
+            <!-- Potensi 2 -->
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+              <img src="puncak-pasir-kimaung.png" alt="Pengunjung menikmati matahari terbenam dari Puncak Pasir Kimaung" class="w-full h-52 object-cover">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <span class="font-label text-label-md text-light-secondary uppercase tracking-wider" data-design-text-token="label-md">Ekowisata Alam</span>
+                <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Puncak Pasir Kimaung</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Destinasi wisata alam pegunungan dan perkemahan keluarga yang dikelola warga.
+                </p>
+              </div>
+            </article>
+
+            <!-- Potensi 3 -->
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDX5vMra-BuQ_tNgSheLwfS0Gw_SLahWa9GvYu0rnJucr8QiQAizUUZOOFjYPCjlbLpVAWqJIuL1vq3qpdPO4eafDeXsdswvAe6FxepiunGep5CDCOc60_NrQXfFkO2GDfx98ihhPL006GGxyYPd2uwld2CmjXcsWDt-cxlhNzWrWUz2aXd_gzOYzpZ648GrLLGivyu0aQa97MrwnSSKeeLwHX0w0tTH_yyPUa_AJXMbEbg_UKRbFrvNwB6-g" alt="Anyaman bambu dan kemasan kopi sangrai UMKM Desa Sirnajaya" class="w-full h-52 object-cover">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <span class="font-label text-label-md text-light-secondary uppercase tracking-wider" data-design-text-token="label-md">Ekonomi Kreatif</span>
+                <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">UMKM Anyaman Bambu</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Sebanyak 42 perajin anyaman bambu, gula aren, dan kemasan kopi lokal tergabung dalam sentra pemasaran BUMDes Sirna Mandiri.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Struktur Pemerintahan -->
+      <section id="pemerintahan" class="max-w-6xl mx-auto px-gutter-lg py-section-lg">
+        <div class="flex flex-col gap-gutter-xs max-w-prose mb-gutter-xl">
+          <span class="font-label text-label-md text-light-secondary uppercase tracking-wider" data-design-text-token="label-md">Bab 07 · Organisasi Perangkat Desa</span>
+          <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Struktur Pemerintahan Desa</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Susunan pimpinan dan perangkat pelaksana Pemerintah Desa Sirnajaya periode 2021–2027.
+          </p>
+        </div>
+
+        <!-- Pimpinan Desa -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg mb-gutter-lg">
+          <article class="bg-light-primary text-light-on-primary rounded-md p-gutter-lg flex items-center gap-gutter-lg">
+            <div class="w-14 h-14 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">person</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-primary-container uppercase tracking-wider" data-design-text-token="label-md">Kepala Desa Sirnajaya</span>
+              <h3 class="font-headline text-headline-sm text-light-on-primary" data-design-text-token="headline-sm">H. Asep Supendi</h3>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex items-center gap-gutter-lg">
+            <div class="w-14 h-14 rounded-full bg-light-surface-variant text-light-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">badge</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface-variant uppercase tracking-wider" data-design-text-token="label-md">Sekretaris Desa</span>
+              <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Uus Nendar</h3>
+            </div>
+          </article>
+        </div>
+
+        <!-- Kaur & Kasi -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md mb-gutter-lg">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-primary uppercase" data-design-text-token="label-md">Kaur Tata Usaha &amp; Umum</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Hana Herlin</span>
+          </article>
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-primary uppercase" data-design-text-token="label-md">Kaur Keuangan</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Ujang japarudin</span>
+          </article>
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-primary uppercase" data-design-text-token="label-md">Kaur Perencanaan</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">abud Sehabudin</span>
+          </article>
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Kasi Pemerintahan</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Isur Suryadi</span>
+          </article>
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Kasi Kesejahteraan</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Yanto Heryanto</span>
+          </article>
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Kasi Pelayanan</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Egi G. Gumilar</span>
+          </article>
+        </div>
+
+        <!-- Kepala Dusun & BPD -->
+        <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Kepala Dusun I (Gunungjantra)</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Dwi</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Kepala Dusun II (Sukajaya)</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Dwi</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Kepala Dusun III (Awiluar)</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Dwi</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Kepala Dusun IV (Cibeunteur)</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Dwi</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Kepala Dusun V (Sukasirna)</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Dwi</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Kepala Dusun VI (Cinangsi)</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Dwi</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Kepala Dusun VII (Girimekar)</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Dwi</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer Shell -->
+    <footer id="kontak" class="bg-light-primary text-light-on-primary border-t border-light-primary-container">
+      <div class="max-w-6xl mx-auto px-gutter-lg py-section-sm grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <img src="logo.png" alt="Logo Kabupaten Tasikmalaya" class="w-8 h-8 object-contain shrink-0">
+            <span class="font-headline text-title-lg text-light-on-primary" data-design-text-token="title-lg">Desa Sirnajaya</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-primary-container text-pretty" data-design-text-token="body-sm">
+            Portal resmi informasi publik, profil wilayah, dan pelayanan administrasi Pemerintah Desa Sirnajaya, Kecamatan Karangjaya, Kabupaten Tasikmalaya.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-md text-light-on-primary uppercase tracking-wider" data-design-text-token="label-md">Navigasi Portal</h3>
+          <ul class="flex flex-col gap-gutter-xs">
+            <li><a href="beranda_desa_sirnajaya_desktop.html" class="font-body text-body-sm text-light-on-primary-container hover:text-light-on-primary" data-design-text-token="body-sm">Beranda</a></li>
+            <li><a href="profil_desa_desa_sirnajaya.html" class="font-body text-body-sm text-light-on-primary" data-design-text-token="body-sm">Profil Desa</a></li>
+            <li><a href="potensi_wisata_desa_sirnajaya.html" class="font-body text-body-sm text-light-on-primary-container hover:text-light-on-primary" data-design-text-token="body-sm">Potensi &amp; Wisata</a></li>
+            <li><a href="pemerintahan_desa_sirnajaya.html" class="font-body text-body-sm text-light-on-primary-container hover:text-light-on-primary" data-design-text-token="body-sm">Struktur Pemerintahan</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-md text-light-on-primary uppercase tracking-wider" data-design-text-token="label-md">Bagian Profil</h3>
+          <ul class="flex flex-col gap-gutter-xs">
+            <li><a href="#sejarah" class="font-body text-body-sm text-light-on-primary-container hover:text-light-on-primary" data-design-text-token="body-sm">Sejarah Desa</a></li>
+            <li><a href="#visi-misi" class="font-body text-body-sm text-light-on-primary-container hover:text-light-on-primary" data-design-text-token="body-sm">Visi dan Misi</a></li>
+            <li><a href="#geografis" class="font-body text-body-sm text-light-on-primary-container hover:text-light-on-primary" data-design-text-token="body-sm">Kondisi Geografis</a></li>
+            <li><a href="#kependudukan" class="font-body text-body-sm text-light-on-primary-container hover:text-light-on-primary" data-design-text-token="body-sm">Data Kependudukan</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-md text-light-on-primary uppercase tracking-wider" data-design-text-token="label-md">Kantor Desa</h3>
+          <p class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Desa Sirnajaya, Kecamatan Karangjaya, Kabupaten Tasikmalaya</p>
+          <p class="font-mono text-mono-sm text-light-on-primary-container" data-design-text-token="mono-sm">Senin–Jumat · 08.00–15.30 WIB</p>
+          <p class="font-mono text-mono-sm text-light-on-primary" data-design-text-token="mono-sm">desa@sirnajaya.desa.id</p>
+        </div>
+      </div>
+
+      <div class="border-t border-light-primary-container">
+        <div class="max-w-6xl mx-auto px-gutter-lg py-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <span class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">© 2026 Pemerintah Desa Sirnajaya. Seluruh hak cipta dilindungi.</span>
+          <span class="font-mono text-mono-sm text-light-on-primary-container" data-design-text-token="mono-sm">sirnajaya.desa.id</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>
